@@ -25,7 +25,7 @@
 ## 装上
 
 ```bash
-npx -y skills add <你的GitHub用户名>/selfmedia-skill -g --all
+npx -y skills add openadv/selfmedia -g --all
 ```
 
 装完跟 AI 说一句：
